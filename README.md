@@ -11,7 +11,7 @@ Exploratory data analysis of `StudentsPerformance.csv` (`n = 1,000`) for the AI/
 
 ## Deliverables
 - **Notebook:** `students_performance_eda.ipynb`
-- **Full Report (PDF):** https://drive.google.com/YOUR_PDF_SHARE_LINK_HERE
+- **Full Report (PDF):** https://docs.google.com/document/d/1iHmj20bSIJKz5Jvqdf7o5i1_Tl8rz0SXpviMLNsFczk/edit?usp=drivesdk
 
 ## Dataset Source
 Kaggle — *Students Performance in Exams* (`StudentsPerformance.csv`): https://www.kaggle.com/datasets/spscientist/students-performance-in-exams
